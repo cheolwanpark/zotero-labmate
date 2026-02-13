@@ -13,7 +13,7 @@ export async function applyPromptToCurrentReader(
   const headers = await getCodexHeaders();
   if (!headers) {
     throw new Error(
-      "ChatGPT Pro/Plus is not connected. Use 'Labmate: Connect ChatGPT Pro/Plus' first.",
+      "ChatGPT Pro/Plus is not connected. Use 'Open Auth Setting' first.",
     );
   }
 
