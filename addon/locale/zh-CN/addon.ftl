@@ -1,0 +1,11 @@
+startup-begin = Labmate 加载中
+startup-finish = Labmate 已就绪
+menuitem-label = Labmate 命令
+menupopup-label = Labmate 菜单
+menuitem-submenulabel = Labmate
+menuitem-filemenulabel = Labmate 文件菜单
+prefs-title = Labmate
+prefs-table-title = 标题
+prefs-table-detail = 详情
+tabpanel-lib-tab-label = 库标签
+tabpanel-reader-tab-label = 阅读器标签

@@ -1,0 +1,11 @@
+item-section-example1-head-text =
+    .label = Labmate: 条目信息
+item-section-example1-sidenav-tooltip =
+    .tooltiptext = Labmate 条目信息面板
+item-section-example2-head-text =
+    .label = Labmate: 侧边栏[{$status}]
+item-section-example2-sidenav-tooltip =
+    .tooltiptext = Labmate 侧边栏面板
+item-section-example2-button-tooltip =
+    .tooltiptext = 移除此面板
+item-info-row-example-label = 示例行

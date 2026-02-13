@@ -1,0 +1,11 @@
+startup-begin = Labmate is loading
+startup-finish = Labmate is ready
+menuitem-label = Labmate command
+menupopup-label = Labmate menu
+menuitem-submenulabel = Labmate
+menuitem-filemenulabel = Labmate file menu
+prefs-title = Labmate
+prefs-table-title = Title
+prefs-table-detail = Detail
+tabpanel-lib-tab-label = Lib Tab
+tabpanel-reader-tab-label = Reader Tab

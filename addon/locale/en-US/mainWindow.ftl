@@ -1,0 +1,11 @@
+item-section-example1-head-text =
+    .label = Labmate: Item Info
+item-section-example1-sidenav-tooltip =
+    .tooltiptext = Labmate item section
+item-section-example2-head-text =
+    .label = Labmate: Sidebar [{$status}]
+item-section-example2-sidenav-tooltip =
+    .tooltiptext = Labmate sidebar section
+item-section-example2-button-tooltip =
+    .tooltiptext = Unregister this section
+item-info-row-example-label = Example Row
